@@ -16,6 +16,8 @@
             pkgs.python312
             pkgs.python312Packages.pip
             pkgs.python312Packages.virtualenv
+            pkgs.nodePackages.typescript-language-server
+            pkgs.nodePackages.typescript  # often needed as well
 
             pkgs.python312Packages.pytest
           ] ++ (with pkgs.python312Packages; [epc orjson sexpdata six setuptools paramiko rapidfuzz watchdog packaging]);
